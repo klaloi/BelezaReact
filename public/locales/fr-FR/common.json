@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "catalog": "Catalogue",
+    "deals": "Promotions",
+    "cart": "Panier",
+    "account": "Mon Compte",
+    "orders": "Mes Commandes",
+    "wishlist": "Favoris",
+    "search": "Rechercher des produits..."
+  },
+  "actions": {
+    "addToCart": "Ajouter au Panier",
+    "buyNow": "Acheter Maintenant",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "continue": "Continuer",
+    "viewAll": "Voir Tout"
+  },
+  "cart": {
+    "title": "Panier",
+    "empty": "Votre panier est vide",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "total": "Total",
+    "checkout": "Passer la Commande"
+  },
+  "auth": {
+    "signIn": "Se Connecter",
+    "signUp": "S'inscrire",
+    "signOut": "Se Déconnecter"
+  },
+  "loading": "Chargement..."
+}
